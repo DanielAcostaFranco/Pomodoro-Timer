@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Pomodoro</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <h1>Work Effectively</h1>
+    <div>
+    <label>
+        Focus (minutes):
+        <input id="focusInput" type="number" value="25" min="1">
+    </label>
+    </div>
+
+    <div>
+    <label>
+        Break (minutes):
+        <input id="breakInput" type="number" value="5" min="1">
+    </label>
+    </div>
+
+    <div id="time">25:00</div>
+
+    <button id="start">Start</button>
+    <button id="pause">Pause</button>
+    <button id="reset">Reset</button>
+    <audio id="alarmSound" src="alarm.mp3"></audio>
+    
+
+    <footer><p>Made by Daniel ❤️ </p></footer>
+</body>
+</html>
